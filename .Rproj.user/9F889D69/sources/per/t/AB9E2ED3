@@ -1,0 +1,26 @@
+{
+    "id": "AB9E2ED3",
+    "path": "C:/Users/Mobley/Desktop/synsarc-registry/R/01_fetch_clinical_data.R",
+    "project_path": "R/01_fetch_clinical_data.R",
+    "type": "r_source",
+    "hash": "4211284583",
+    "contents": "",
+    "dirty": true,
+    "created": 1784648467902.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "152,0",
+        "scrollLine": "131"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1784575425,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1784648979226,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,26 @@
+{
+    "id": "207958C2",
+    "path": "C:/Users/Mobley/Desktop/synsarc-registry/run_pipeline.R",
+    "project_path": "run_pipeline.R",
+    "type": "r_source",
+    "hash": "1342561974",
+    "contents": "",
+    "dirty": false,
+    "created": 1784574598413.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "48,0",
+        "scrollLine": "27"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1784571106,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1784571106,
+    "read_only": false,
+    "read_only_alternatives": []
+}
